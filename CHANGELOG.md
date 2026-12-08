@@ -121,6 +121,13 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   while genuineness of authorization, authorship, and scope boundaries are honored
   by discipline (mechanism unchanged). See ADR 0016.
 
+- Dependency updates: GitHub Actions `actions/checkout` v4.2.2 → v7.0.1,
+  `actions/setup-node` v4.4.0 → v7.1.0, `actions/create-github-app-token` v3.2.0 →
+  v3.4.0, `googleapis/release-please-action` v4.4.1 → v5.0.0 (all SHA-pinned);
+  the validation-only `product/scripts` toolchain moves to `@axe-core/playwright`
+  4.14.1, `axe-core` 4.14.1, `pixelmatch` 8.0.0 (new OKLab/HyAB colour metric —
+  diff counts can differ from v7), and `playwright`/`playwright-core` 1.65.1.
+
 ### Fixed
 
 - Corrected the eval-record schema documentation in `kit-validation` to match the
