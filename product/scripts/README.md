@@ -362,9 +362,10 @@ What the installer does **not** ship is the **validation-only scaffolding** in
 this directory: the `package.json` (`private: true`, `@ai-dlc/visual-qa-validation`),
 its `package-lock.json`, the installed `node_modules/`, and the `test/` suite are
 **fenced out of the consumer payload**. That `package.json` pins the toolchain
-**this repo's own tests** run against — `@axe-core/playwright` 4.11.3, `axe-core`
-4.12.1, `pixelmatch` 7.2.0, `playwright` 1.56.1, `playwright-core` 1.56.1, and
-`pngjs` 7.0.0, with a committed `package-lock.json`. Consumers install their
+**this repo's own tests** run against — `@axe-core/playwright` 4.14.1, `axe-core`
+4.14.1, `pixelmatch` 8.0.0, `playwright` 1.65.1, `playwright-core` 1.65.1, and
+`pngjs` 7.0.0, with a committed `package-lock.json`. Installing that toolchain
+needs Node >= 22.12 (the `@axe-core/playwright` 4.14 engine floor). Consumers install their
 **own** pinned Playwright/axe toolchain and the tools resolve those modules from
 the **consumer repo's** `node_modules` (orchestrate, don't bundle).
 
