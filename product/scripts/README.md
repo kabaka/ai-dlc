@@ -363,7 +363,7 @@ this directory: the `package.json` (`private: true`, `@ai-dlc/visual-qa-validati
 its `package-lock.json`, the installed `node_modules/`, and the `test/` suite are
 **fenced out of the consumer payload**. That `package.json` pins the toolchain
 **this repo's own tests** run against — `@axe-core/playwright` 4.14.1, `axe-core`
-4.14.1, `pixelmatch` 8.0.0, `playwright` 1.65.1, `playwright-core` 1.65.1, and
+4.14.1, `pixelmatch` 8.0.0, `playwright` 1.65.2, `playwright-core` 1.65.2, and
 `pngjs` 7.0.0, with a committed `package-lock.json`. Installing that toolchain
 needs Node >= 22.12 (the `@axe-core/playwright` 4.14 engine floor). Consumers install their
 **own** pinned Playwright/axe toolchain and the tools resolve those modules from
