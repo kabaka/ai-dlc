@@ -128,6 +128,10 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   4.14.1, `axe-core` 4.14.1, `pixelmatch` 8.0.0 (new OKLab/HyAB colour metric —
   diff counts can differ from v7), and `playwright`/`playwright-core` 1.65.1.
 
+- Dependency updates: GitHub Actions `actions/setup-node` v7.1.0 → v7.2.0
+  (SHA-pinned); the validation-only `product/scripts` toolchain moves to
+  `playwright`/`playwright-core` 1.65.2.
+
 ### Fixed
 
 - Corrected the eval-record schema documentation in `kit-validation` to match the
