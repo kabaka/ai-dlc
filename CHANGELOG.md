@@ -136,6 +136,11 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
   v5.0.2 (SHA-pinned); the validation-only `product/scripts` toolchain moves to
   `playwright`/`playwright-core` 1.66.0.
 
+- Dependency updates: GitHub Actions `actions/create-github-app-token` v3.4.0 →
+  v3.5.0 and `googleapis/release-please-action` v5.0.2 → v5.0.4 (SHA-pinned); the
+  validation-only `product/scripts` toolchain moves to
+  `playwright`/`playwright-core` 1.66.1.
+
 ### Fixed
 
 - Corrected the eval-record schema documentation in `kit-validation` to match the
